@@ -1,0 +1,13 @@
+app_id: "app-51422"
+az_account: a1a-51422-dev-test-sub-ioiat-01
+services:
+    - aks
+    - vm
+    - vmss
+    - psql
+
+VM_EXCLUDE_VMS: ala-12345-dev-vm01
+VMSS_EXCLUDE: ala-12345-dev-vmss01
+VM_EXCLUDE_REGION: northeurope
+VMSS_EXCLUDE_REGION: northeurope
+
